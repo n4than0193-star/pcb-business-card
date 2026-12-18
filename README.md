@@ -21,7 +21,7 @@ Ordering the PCB from **JLCPCB** costs **£12.58** total (including shipping to 
 ![Schematic screenshot](Screenshot 2026-12-18 001111.png)
 
 ### PCB Layout
-![PCB layout screenshot](Screenshot 2026-12-18 001120.png)
+![PCB layout screenshot](Screenshot 2026-12-18 001111.png)
 
 ### 3D Viewer
 ![3D viewer render](Screenshot 2026-12-18 001152.png)
